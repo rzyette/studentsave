@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StudentSave helps students plan their money and find trusted student support.">
+    <title>Student discounts| StudentSave</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="StudentSave home">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span><span class="brand-name">StudentSave</span><span class="brand-tagline">A simpler start to student budgeting</span></span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="budget.html">Budget</a>
+                <a href="support.html">Support</a>
+                <a href="discounts.html" aria-current="page">Discounts</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Student discounts</p>
+        <section class="page-intro">
+            <span class="eyebrow">Small savings add up</span>
+            <h1>Student discounts</h1>
+            <p>A starting list of places to check for student offers. Availability and eligibility can change, so always confirm the latest terms with the provider.</p>
+        </section>
+        <div class="filter-row" role="group" aria-label="Filter discounts">
+            <button type="button" class="chip" aria-pressed="true" data-filter="all">All</button>
+            <button type="button" class="chip" aria-pressed="false" data-filter="Travel">Travel</button>
+            <button type="button" class="chip" aria-pressed="false" data-filter="Food and drink">Food</button>
+            <button type="button" class="chip" aria-pressed="false" data-filter="Software">Software</button>
+            <button type="button" class="chip" aria-pressed="false" data-filter="Entertainment">Entertainment</button>
+            <button type="button" class="chip" aria-pressed="false" data-filter="Shopping">Shopping</button>
+        </div>
+        <section class="discount-grid" aria-label="Student discount categories">
+            <article class="panel discount-card">
+                <span class="discount-symbol" aria-hidden="true">↗</span>
+                <span class="category-tag">Travel</span>
+                <h2>Student Leap Card</h2>
+                <p>Check reduced public transport fares and eligibility for a Student Leap Card.</p>
+                <a class="text-link" href="https://about.leapcard.ie/young-adult-and-student-leap-cards" target="_blank" rel="noopener">Check card information ↗</a>
+            </article>
+            <article class="panel discount-card">
+                <span class="discount-symbol" aria-hidden="true">✎</span>
+                <span class="category-tag">Software</span>
+                <h2>Student software offers</h2>
+                <p>Look for education pricing on software, productivity tools and creative applications.</p>
+                <a class="text-link" href="https://www.microsoft.com/en-ie/education" target="_blank" rel="noopener">Explore Microsoft Education ↗</a>
+            </article>
+            <article class="panel discount-card">
+                <span class="discount-symbol" aria-hidden="true">♫</span>
+                <span class="category-tag">Entertainment</span>
+                <h2>Student subscriptions</h2>
+                <p>Some music and entertainment services offer student plans with eligibility checks.</p>
+                <a class="text-link" href="https://www.spotify.com/ie/student/" target="_blank" rel="noopener">Check Spotify Student ↗</a>
+            </article>
+            <article class="panel discount-card">
+                <span class="discount-symbol" aria-hidden="true">☕</span>
+                <span class="category-tag">Food and drink</span>
+                <h2>Food offers</h2>
+                <p>Check local cafés, campus outlets and student apps for current meal deals and promotions.</p>
+                <a class="text-link" href="https://www.studentbeans.com/ie" target="_blank" rel="noopener">Browse Student Beans ↗</a>
+            </article>
+            <article class="panel discount-card">
+                <span class="discount-symbol" aria-hidden="true">⌂</span>
+                <span class="category-tag">Shopping</span>
+                <h2>Everyday essentials</h2>
+                <p>Compare student offers before buying clothing, technology and study supplies.</p>
+                <a class="text-link" href="https://www.myunidays.com/IE/en-IE" target="_blank" rel="noopener">Browse UNiDAYS ↗</a>
+            </article>
+            <article class="panel discount-card">
+                <span class="discount-symbol" aria-hidden="true">＋</span>
+                <span class="category-tag">More savings</span>
+                <h2>Discover more offers</h2>
+                <p>Use student discount directories to discover offers and check the terms before purchasing.</p>
+                <a class="text-link" href="https://www.studentbeans.com/ie" target="_blank" rel="noopener">Explore student offers ↗</a>
+            </article>
+        </section>
+        
+    </main>
+    <footer class="site-footer">
+        <p><strong>StudentSave</strong> · Plan your money. Find your support.</p>
+    
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

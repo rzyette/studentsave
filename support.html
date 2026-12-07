@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StudentSave helps students plan their money and find trusted student support.">
+    <title>Student support | StudentSave</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="StudentSave home">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span><span class="brand-name">StudentSave</span><span class="brand-tagline">A simpler start to student budgeting</span></span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="budget.html">Budget</a>
+                <a href="support.html" aria-current="page">Support</a>
+                <a href="discounts.html">Discounts</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Student support</p>
+        <section class="page-intro">
+            <span class="eyebrow">You do not have to figure it out alone</span>
+            <h1>Support</h1>
+            <p>Support information can be spread across different websites. Start here, then follow the official links to check eligibility, deadlines and application details.</p>
+        </section>
+        <section class="panel finder" id="finder" aria-labelledby="finder-title">
+            <div class="finder-head">
+                <h2 id="finder-title">Find support that might apply to you</h2>
+                <span class="finder-progress" id="finder-progress">Question 1 of 3</span>
+            </div>
+            <div class="progress-bar" aria-hidden="true"><span id="progress-fill"></span></div>
+            <div id="finder-body">
+                <p class="finder-question" id="finder-question"></p>
+                <div class="choice-row" id="finder-choices"></div>
+                <button type="button" class="link-button" id="finder-back" hidden>← Back</button>
+            </div>
+            <div id="finder-done" hidden>
+                <p class="finder-summary" id="finder-summary"></p>
+                <button type="button" class="link-button" id="finder-restart">Change my answers</button> · <button type="button" class="link-button" id="finder-showall">Show all supports</button>
+            </div>
+        </section>
+        <h2 class="results-title" id="results-title">All supports</h2>
+        <section class="support-grid" aria-label="Student support options">
+            <article class="listing-card" data-id="susi">
+                <span class="category-tag">Grants and funding</span>
+                <h2>SUSI student grant</h2>
+                <p>Means-tested financial support for eligible students in approved courses.</p>
+                <ul><li>Check eligibility and income criteria</li><li>Review application dates</li><li>Prepare the required documents</li></ul>
+                <p class="who">Who can apply: students who meet SUSI’s nationality, residence and income rules.</p>
+                <p class="checked" data-note></p>
+                <p class="last-checked">Last checked: December 2026</p>
+                <a class="text-link" href="https://www.susi.ie/" target="_blank" rel="noopener">Visit the official SUSI website ↗</a>
+            </article>
+            <article class="listing-card" data-id="saf">
+                <span class="category-tag">Emergency assistance</span>
+                <h2>Student Assistance Fund</h2>
+                <p>Financial support that may help students experiencing financial difficulty during their studies.</p>
+                <ul><li>Contact your college access or student support office</li><li>Ask about local application procedures</li><li>Check what costs may be covered</li></ul>
+                <p class="who">Who can apply: full- and part-time students. International students are not eligible.</p>
+                <p class="checked" data-note></p>
+                <p class="last-checked">Last checked: December 2026</p>
+                <a class="text-link" href="https://hea.ie/funding-governance-performance/funding/student-finance/student-assistance-fund/" target="_blank" rel="noopener">Go to the official SAF page ↗</a>
+            </article>
+            <article class="listing-card" data-id="services">
+                <span class="category-tag">College services</span>
+                <h2>Student support services</h2>
+                <p>Colleges may offer financial guidance, counselling, disability support and practical advice.</p>
+                <ul><li>Speak with the student support team</li><li>Ask about confidential appointments</li><li>Find out what services are available</li></ul>
+                <p class="who">Who can apply: all registered students.</p>
+                <p class="checked" data-note></p>
+                <p class="last-checked">Last checked: December 2026</p>
+                <a class="text-link" href="https://www.tudublin.ie/" target="_blank" rel="noopener">Explore TU Dublin services ↗</a>
+            </article>
+            <article class="listing-card" data-id="su">
+                <span class="category-tag">Advice and guidance</span>
+                <h2>Students’ Union</h2>
+                <p>Your Students’ Union can help you find advice, representation and campus-specific support.</p>
+                <ul><li>Ask about hardship supports</li><li>Find campus advice services</li><li>Get help navigating college resources</li></ul>
+                <p class="who">Who can apply: all students.</p>
+                <p class="checked" data-note></p>
+                <p class="last-checked">Last checked: December 2026</p>
+                <a class="text-link" href="https://www.tudublinsu.ie/" target="_blank" rel="noopener">Visit TU Dublin Students’ Union ↗</a>
+            </article>
+            <article class="listing-card" data-id="intl" hidden>
+                <span class="category-tag">International students</span>
+                <h2>International student office</h2>
+                <p>Your college’s international office can advise on fees, part-time work rules and emergency support.</p>
+                <ul><li>Ask about hardship or emergency funds</li><li>Check rules on working while you study</li><li>Get help with fee payment plans</li></ul>
+                <p class="who">Who can apply: international students.</p>
+                <p class="checked" data-note></p>
+                <p class="last-checked">Last checked: December 2026</p>
+                <a class="text-link" href="https://www.tudublin.ie/" target="_blank" rel="noopener">Visit TU Dublin ↗</a>
+            </article>
+        </section>
+        
+    </main>
+    <footer class="site-footer">
+        <p><strong>StudentSave</strong> · Plan your money. Find your support.</p>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>

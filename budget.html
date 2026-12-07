@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="StudentSave helps students plan their money and find trusted student support.">
+    <title>Budget calculator | StudentSave</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="index.html" aria-label="StudentSave home">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span><span class="brand-name">StudentSave</span><span class="brand-tagline">A simpler start to student budgeting</span></span>
+            </a>
+            <nav aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="budget.html" aria-current="page">Budget</a>
+                <a href="support.html">Support</a>
+                <a href="discounts.html">Discounts</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <p class="breadcrumb"><a href="index.html">Home</a> / Budget calculator</p>
+        <section class="page-intro">
+            <span class="eyebrow">Your money, made clearer</span>
+            <h1>Budget</h1>
+            <p>Enter your pay and regular costs to see what is left each month.</p>
+        </section>
+        <div class="budget-layout">
+            <form class="panel" id="budget-form" aria-labelledby="income-heading" novalidate>
+                <h2 id="income-heading">1. Your income</h2>
+                <div class="income-row">
+                    <div class="field"><label for="income">Take-home pay (€)</label><input id="income" type="number" min="0" step="0.01" placeholder="e.g. 150" aria-describedby="income-help"><small id="income-help">Include wages, grants or other regular income.</small></div>
+                    <div class="field"><label for="frequency">How often?</label><select id="frequency"><option value="week">Per week</option><option value="month">Per month</option></select><small>Hours change? Use an average week.</small></div>
+                </div>
+                <h2>2. Your monthly costs</h2>
+                <div class="form-grid">
+                    <div class="field"><label for="rent">Rent / accommodation (€)</label><input id="rent" class="cost" type="number" min="0" step="0.01" placeholder="e.g. 350"></div>
+                    <div class="field"><label for="travel">Travel (€)</label><input id="travel" class="cost" type="number" min="0" step="0.01" placeholder="e.g. 80"></div>
+                    <div class="field"><label for="food">Food (€)</label><input id="food" class="cost" type="number" min="0" step="0.01" placeholder="e.g. 180"></div>
+                    <div class="field"><label for="phone">Phone (€)</label><input id="phone" class="cost" type="number" min="0" step="0.01" placeholder="e.g. 20"></div>
+                    <div class="field"><label for="bills">Bills (€)</label><input id="bills" class="cost" type="number" min="0" step="0.01" placeholder="e.g. 60"></div>
+                    <div class="field"><label for="other">Books and other (€)</label><input id="other" class="cost" type="number" min="0" step="0.01" placeholder="e.g. 50"></div>
+                </div>
+                <p class="form-error" id="form-error" role="alert" hidden>Please enter your pay first.</p>
+                <button class="fake-button" type="submit">Calculate my budget</button>
+                <p class="privacy-note small"><span class="lock" aria-hidden="true"></span>Your numbers stay on this device. Nothing is sent or saved.</p>
+            </form>
+            <aside class="panel result-panel" id="result-panel" aria-labelledby="result-heading" aria-live="polite">
+                <span class="result-label">Your result</span>
+                <h2 id="result-heading">Money left this month</h2>
+                <strong class="result-number" id="result-number">€0.00</strong>
+                <p id="result-message">Fill in your pay and costs, then press Calculate.</p>
+                <div class="result-note" id="result-breakdown" hidden>
+                    <p><strong>Your breakdown</strong></p>
+                    <p>Monthly income <span id="b-income"></span></p>
+                    <p>Monthly costs <span id="b-costs"></span></p>
+                    <p><strong>Remaining <span id="b-left"></span></strong></p>
+                </div>
+                <a class="button-link support-cta" id="support-cta" href="support.html#finder" hidden>See support you might get →</a>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer">
+        <p><strong>StudentSave</strong> · Plan your money. Find your support.</p>
+        
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
